@@ -1,0 +1,6 @@
+{
+  "name": "AlphaScope",
+  "description": "Early-stage small-cap crypto token intelligence terminal with live DEX heuristics and search-grounded explainable trading signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
